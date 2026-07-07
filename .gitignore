@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.codebuddy/
+.vscode/
+.idea/
+
+# Runtime generated files
+templates.json
+issues.json
+admin_password.txt
+
+# ZIP archives
+*.zip
